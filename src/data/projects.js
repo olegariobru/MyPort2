@@ -39,6 +39,7 @@ export const projects = [
     "image": "/projects/marmitas.webp",
     "showcaseLabel": "Ver captura",
     "showcaseUrl": "/projects/marmitas.webp",
+    "demoUrl": "https://cardapio-marmitas.vercel.app",
     "repositoryUrl": "https://github.com/olegariobru/cardapio-marmitas"
   },
   {
