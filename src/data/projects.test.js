@@ -4,7 +4,7 @@ import { projects } from './projects.js';
 
 test('mantém AccessManager primeiro e inclui os novos projetos', () => {
   assert.deepEqual(projects.map(({ name }) => name), [
-    'AccessManager', 'SERVNET — Carteirinha', 'Carolina Alcântara', 'mycash', 'Quem não me segue?', 'ARKtetura', 'RenameOS Desktop', 'pyCacador',
+    'AccessManager', 'SERVNET — Carteirinha', 'Carolina Alcântara', 'Cardápio de marmitas fit', 'Caderneta Flor', 'Quem não me segue?', 'ARKtetura', 'RenameOS Desktop', 'pyCacador',
   ]);
 });
 test('cada card tem links de demonstração ou documentação e repositório', () => {
