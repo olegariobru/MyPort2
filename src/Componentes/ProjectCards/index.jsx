@@ -62,6 +62,7 @@ export default function ProjectCards({ featured = false }) {
         <p className={styles.projectDescription}>{t(project.description)}</p>
         <div className={styles.projectActions}>
           <a className={styles.projectLink} href={project.showcaseUrl} target="_blank" rel="noreferrer">{t(project.showcaseLabel)}</a>
+          {project.demoUrl && <a className={styles.projectLink} href={project.demoUrl} target="_blank" rel="noreferrer">{t("Abrir demonstração")}</a>}
           {project.repositoryUrl && <a className={styles.projectLink} href={project.repositoryUrl} target="_blank" rel="noreferrer">{t("Ver GitHub")}</a>}
         </div>
       </div>

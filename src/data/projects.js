@@ -32,14 +32,25 @@ export const projects = [
     "repositoryUrl": "https://github.com/olegariobru/CAadv"
   },
   {
-    "slug": "mycash",
-    "name": "mycash",
-    "type": "Desktop · Finanças",
-    "description": "Aplicativo Python para acompanhar metas e despesas mensais e arquivar comprovantes em banco local.",
-    "image": "/projects/mycash.webp",
+    "slug": "cardapio-marmitas",
+    "name": "Cardápio de marmitas fit",
+    "type": "Web · Alimentação",
+    "description": "Loja de marmitas com kits semanais, painel de pedidos e pagamento via Mercado Pago. A demonstração usa dados fictícios.",
+    "image": "/projects/marmitas.webp",
     "showcaseLabel": "Ver captura",
-    "showcaseUrl": "/projects/mycash.webp",
-    "repositoryUrl": "https://github.com/olegariobru/mycash"
+    "showcaseUrl": "/projects/marmitas.webp",
+    "demoUrl": "https://cardapio-marmitas.vercel.app",
+    "repositoryUrl": "https://github.com/olegariobru/cardapio-marmitas"
+  },
+  {
+    "slug": "caderneta-flor",
+    "name": "Caderneta Flor",
+    "type": "Web · Vendas",
+    "description": "Agenda de vendas e recebimentos para revenda de cosméticos, com login e dados salvos na nuvem.",
+    "image": "/projects/caderneta.webp",
+    "showcaseLabel": "Ver captura",
+    "showcaseUrl": "/projects/caderneta.webp",
+    "repositoryUrl": null
   },
   {
     "slug": "quem-nao-me-segue",

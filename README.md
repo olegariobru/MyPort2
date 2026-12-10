@@ -17,6 +17,8 @@ Portfólio pessoal para apresentar minha experiência em Tecnologia da Informaç
 | Projeto | Finalidade |
 | --- | --- |
 | AccessManager | Organização de acessos e informações de RH |
+| Cardápio de marmitas fit | Cardápio, kits semanais e pedidos de marmitas |
+| Caderneta Flor | Agenda de vendas e recebimentos |
 | ARKtetura | Site para um escritório de arquitetura e urbanismo |
 | RenameOS Desktop | Padronização e renomeação de arquivos em lote |
 | pyCacador | Localização de arquivos duplicados |
